@@ -16,7 +16,7 @@ An example package looks like this:
 ```
 > title
 
-The title of your project! Can be basically whatever you want.
+The title of your project! Can be basically whatever you want, though should probably be under 50 characters.
 
 > description
 
@@ -36,7 +36,7 @@ Can be in any format you want, though it's recommended to do "x[.x]-info". You c
 
 >> extra
 
-Any info you want that shouldn't be in the main version number itself.
+Any info you want that shouldn't be in the main version string itself.
 
 >> breaking
 
