@@ -49,4 +49,4 @@ An array of packages that you need to use this. "ricing/" refers to another pack
 
 > exampleImage
 
-An example image for your item. It can be a link [http(s)://...] or to a location in the repo [/...].
+An example image for your item. It can be a link [http(s)://...] or to a location in the repo [/...]. If this is not there, or blank, do not try and find an image.
