@@ -11,7 +11,8 @@ An example package looks like this:
   },
   "requiredPackages": [
     "ricing/example2", ["system/eww", "system/eww-git"]
-  ]
+  ],
+  "exampleImage": "/images/example.png"
 }
 ```
 > title
@@ -26,7 +27,7 @@ A small description of what your rice/software does. Preferably, keep under 200 
 
 Where the files are stored in the repo. This won't automatically install it for them, though!
 
->versionInfo
+> versionInfo
 
 Information about the version of your rice/software.
 
@@ -45,3 +46,7 @@ Should be incremented if this breaks a user workflow. i.e. moving a button isn't
 > requiredPackages
 
 An array of packages that you need to use this. "ricing/" refers to another package within here, "system/" refers to something on the end user's system. Arrays within this should be treated as "You need at least one of these packages."
+
+> exampleImage
+
+An example image for your item. It can be a link [http(s)://...] or to a location in the repo [/...].
